@@ -111,7 +111,12 @@ The open-source computer-use ecosystem is expanding rapidly, giving developers c
 - **Description**: Large Action Model (LAM) framework generating executable browser automation pipelines from natural language.
 - **Key Features**: Integrates Playwright, Selenium, and custom VLM engines for enterprise automation.
 
-### 10. 🔌 [Model Context Protocol (MCP) Servers](https://github.com/modelcontextprotocol/servers) 
+### 10. 🛩️ [skycraft](https://github.com/craftlab-ai/skycraft) 
+[![GitHub_Stars](https://img.shields.io/github/stars/craftlab-ai/skycraft?style=social&color=white)](https://github.com/craftlab-ai/skycraft/stargazers)
+- **Description**: Open-source real-time desktop agent for Windows & Linux. Hybrid Python brain + native Rust GUI/client, voice commands, MCP server, 3-layer safety gate, audit log. MIT.
+- **Key Features**: Screen watching, mouse/keyboard/accessibility input, voice (Whisper), MCP, kill switches, dry-run default, pre-built binaries, session replay.
+
+### 11. 🔌 [Model Context Protocol (MCP) Servers](https://github.com/modelcontextprotocol/servers) 
 [![GitHub_Stars](https://img.shields.io/github/stars/modelcontextprotocol/servers?style=social&color=white)](https://github.com/modelcontextprotocol/servers/stargazers)
 - **Description**: Official reference implementation of standardized protocol servers exposing desktop, browser, and local tool capabilities to AI agents.
 - **Key Features**: Standardized tool schemas, secure local IPC, modular computer-use integration.
